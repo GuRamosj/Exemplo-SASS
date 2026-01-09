@@ -1,0 +1,25 @@
+.cabecalho {
+  background-color: #3498db;
+  color: white;
+  padding: 20px;
+}
+.cabecalho__titulo {
+  text-align: center;
+}
+
+.conteudo {
+  padding: 20px;
+}
+.conteudo__paragrafo {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.conteudo__link {
+  color: #3498db;
+  text-decoration: none;
+}
+.conteudo__link:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=estilos.css.map */
